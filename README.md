@@ -1,6 +1,6 @@
 <!-- BriefReady: project overview -->
 <div align="center">
-  <img src=".github/assets/banner.webp" alt="BriefReady banner with Pip, the paper mascot, and a project checklist." width="100%" />
+  <img src=".github/assets/banner.svg" alt="BriefReady banner with Pip, the paper mascot, and a project checklist." width="100%" />
 </div>
 
 <h1 align="center">BriefReady</h1>
@@ -121,14 +121,6 @@ Open the local URL printed by Vite. Choose **Customer demo** or **Developer demo
 
 **Hosted workflow:** A developer creates a seven-day invitation. The customer signs in through the invitation or enters the developer code. Requests and replies are stored in the hosted workspace; notification emails link to the relevant BriefReady conversation. Direct replies inside an email app are not imported.
 
-## Screens
-
-<div align="center">
-  <img src=".github/assets/brief-editor.png" alt="BriefReady editable project brief" width="90%" />
-  <p><em>Edit requirements, check deliverables and prepare client questions.</em></p>
-  <img src=".github/assets/scope-review.png" alt="BriefReady scope change review" width="90%" />
-  <p><em>Review proposed additions before changing the agreed scope.</em></p>
-</div>
 
 ## Architecture
 
