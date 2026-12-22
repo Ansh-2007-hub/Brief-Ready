@@ -4,19 +4,19 @@ export type PipPose = 'wave' | 'think' | 'ready' | 'celebrate';
 
 const POSES: Record<PipPose, { src: string; className: string }> = {
   wave: {
-    src: import.meta.env.BASE_URL + 'resources/pip-waving.svg',
+    src: import.meta.env.BASE_URL + 'resources/pip-waving.png',
     className: 'pip-wave',
   },
   think: {
-    src: import.meta.env.BASE_URL + 'resources/pip-thinking.svg',
+    src: import.meta.env.BASE_URL + 'resources/pip-thinking.png',
     className: 'pip-think',
   },
   ready: {
-    src: import.meta.env.BASE_URL + 'resources/pip-waving.svg',
+    src: import.meta.env.BASE_URL + 'resources/pip-waving.png',
     className: 'pip-ready',
   },
   celebrate: {
-    src: import.meta.env.BASE_URL + 'resources/pip-waving.svg',
+    src: import.meta.env.BASE_URL + 'resources/pip-waving.png',
     className: 'pip-celebrate',
   },
 };

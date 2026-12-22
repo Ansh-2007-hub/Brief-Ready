@@ -169,7 +169,7 @@
 }
 .application .composer {
   background: var(--paper);
-    border: 1px solid #475276;
+  border: 1px solid #475276;
   border-radius: 7px;
   overflow: hidden;
 }
@@ -483,7 +483,7 @@
 .portal .thread:focus-visible {
   outline: 2px solid var(--accent);
 }
-  .portal .thread > span:first-child,
+.portal .thread > span:first-child,
 .portal .thread strong {
   display: flex;
   align-items: center;

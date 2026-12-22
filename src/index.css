@@ -188,8 +188,6 @@ h2 {
   font-size: 13px;
   color: var(--muted);
 }
-  --mono);
-}
 .count {
   font-family: var(--mono);
   font-size: 13px;
@@ -1573,8 +1571,6 @@ textarea.field {
   .source {
     padding: 20px 22px;
     max-height: 32vh;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
   }
   .source .status,
   .jump-list,

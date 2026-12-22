@@ -188,7 +188,7 @@ export default function Desk({
         : { source: '', proposals: [] },
     [selected, client]
   );
-  const drafts =  useRef(new Map<string, Draft>());
+  const drafts = useRef(new Map<string, Draft>());
   const action = useRef({ signature: '', id: '' });
   const seq = useRef(0);
   const checking = useRef(0);
@@ -689,7 +689,7 @@ export default function Desk({
           <strong>Demo</strong>{' '}
           {localDemo
             ? 'Use sample details. Requests stay in this browser for 24 hours.'
-  : 'Storage unavailable. Keep this tab open.'}{' '}
+            : 'Storage unavailable. Keep this tab open.'}{' '}
           No email is sent.
         </p>
       )}
@@ -776,8 +776,7 @@ export default function Desk({
                   </button>
                 </div>
                 <p className="help">
-                  You can also open your developer’s request link to
- fill this
+                  You can also open your developer’s request link to fill this
                   in.
                 </p>
               </div>
@@ -1118,8 +1117,8 @@ export default function Desk({
                           Questions for you
                         </h3>
                         <time>{when(activeQuestion.at)}</time>
-                    </div>
-                    <p>{activeQuestion.text}</p>
+                      </div>
+                      <p>{activeQuestion.text}</p>
                     </section>
                   </>
                 ) : (

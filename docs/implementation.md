@@ -1,6 +1,6 @@
 # Implementation notes
 
-[Back to BriefReady](../README.md) · Round 2 report: supplied in the original source ZIP · [Round 3 plan](BriefReady-Round-3-Plan.md)
+[Back to BriefReady](../README.md) · [Round 2 report](BriefReady-Tokens-Over-Round-2.pdf) · [Round 3 plan](BriefReady-Round-3-Plan.md)
 
 ## Runtime
 

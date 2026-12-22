@@ -166,9 +166,6 @@
 .desk-brand {
   gap: 17px;
 }
-.desk-brand {
-  gap: 17px;
-}
 .portal-badge {
   border: 1px solid #49537e;
   background: #1d2441;
@@ -623,7 +620,7 @@
   border-radius: 5px;
   padding: 18px 21px;
 }
- .model-hints h2 {
+.model-hints h2 {
   font-size: 19px;
   letter-spacing: -0.02em;
   margin: 0 0 5px;
