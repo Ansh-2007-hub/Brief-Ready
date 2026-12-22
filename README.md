@@ -99,7 +99,7 @@ Requirements: Node.js 22.12+ (or a compatible Node.js 24 release) and npm.
 ~~~bash
 git clone https://github.com/Ansh-2007-hub/Brief-Ready.git
 cd Brief-Ready
-npm ci
+npm install
 npm run demo
 ~~~
 
