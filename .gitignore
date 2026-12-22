@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-demo/
+__pycache__/
+*.pyc
+.env*
+freelance_req_extraction*.json
+.heldout.json
+*.log
+.DS_Store
+.venv/
+.vite/
+coverage/
+*.local
+*.pem
+*.key

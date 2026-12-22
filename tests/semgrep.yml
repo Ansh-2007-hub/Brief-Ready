@@ -1,0 +1,32 @@
+rules:
+  - id: raw-review-log
+    message: Avoid logging requests or provider responses.
+    languages: [typescript]
+    severity: ERROR
+    pattern-either:
+      - pattern: console.$M(..., req, ...)
+      - pattern: console.$M(..., request, ...)
+      - pattern: console.$M(..., payload, ...)
+      - pattern: console.$M(..., original, ...)
+  - id: disallow-eval
+    message: Do not evaluate untrusted input.
+    languages: [typescript]
+    severity: ERROR
+    pattern: eval(...)
+  - id: avoid-raw-html
+    message: Render project text with escaped text nodes.
+    languages: [typescript]
+    severity: ERROR
+    pattern-either:
+      - pattern: $E.innerHTML = $VALUE
+      - pattern: $E.outerHTML = $VALUE
+      - pattern: $E.insertAdjacentHTML(...)
+      - pattern-regex: "dangerouslySetInnerHTML[[:space:]]*="
+  - id: no-literal-api-credentials
+    message: Keep credentials out of the source code.
+    severity: ERROR
+    languages: [typescript]
+    pattern-either:
+      - pattern: const apiKey = "..."
+      - pattern: const accessToken = "..."
+      - pattern: const secretKey = "..."

@@ -1,0 +1,12 @@
+{
+  "headline": "Sign in to BriefReady",
+  "subtitle": "Use the email linked to your workspace to open your projects.",
+  "style": {
+    "mode": "dark",
+    "accentColor": "#acb5ff",
+    "backgroundColor": "#101322",
+    "panelColor": "#1a1f34",
+    "textColor": "#f6f3ec",
+    "borderRadius": 4
+  }
+}

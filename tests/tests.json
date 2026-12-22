@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Review and correct a client brief",
+    "sanity": true,
+    "viewport": "desktop",
+    "description": "Verify the guest can turn an unfamiliar request into a copyable, evidence-backed draft.",
+    "covers": [
+      "POST /api/review",
+      "guest analysis",
+      "source quotes",
+      "direct editing from the question list",
+      "requirements, unclear wording and missing decisions",
+      "edit rows",
+      "checklist",
+      "copy brief",
+      "Request, Analysis and Brief progress with a dedicated analysing screen",
+      "Editable brief and optional diagnostics",
+      "Interactive checklist below original request",
+      "PDF export",
+      "Direct guest composer and four editable examples",
+      "Live counts of confirmed items, open issues and questions",
+      "Separated sign-in and immediate developer demo",
+      "Local work type detection"
+    ],
+    "steps": [
+      "Open the homepage without signing in. Choose Developer demo, then Bakery website, check that the request appears in the editable Client request box and choose Review brief.",
+      "During review the message editor gives way to the Analysing your request screen. Wait for the brief to open automatically.",
+      "Check confirmed requirements, unclear wording and missing decisions, then Client questions. Expand More details about the original request to see the health checks.",
+      "Select the fulfillment question, verify that its text is editable, then cancel.",
+      "Select the Bakery website requirement, verify the original quote and change the text to Bakery storefront. Save. Mark Gallery done under Deliverables.",
+      "Choose Copy brief. If a manual copy dialog appears, inspect its text.",
+      "Verify the edit and checked deliverable remain in the single brief view. Choose Export and download the PDF."
+    ],
+    "expected": "The original request remains intact. The brief contains Bakery storefront with an edit label and a checked Gallery. Unclear wording includes modern and ASAP, and delivery and payment decisions are separate from confirmed work. Copy provides feedback or selectable text."
+  },
+  {
+    "name": "Review a customer update without signing in",
+    "viewport": "mobile",
+    "description": "Use both roles without any account or real email.",
+    "covers": [
+      "Separate demo entrances and customer request list",
+      "request submission and acknowledgement",
+      "inbox selection and search",
+      "POST /api/review",
+      "question preview and all questions",
+      "client answers and repeat analysis",
+      "exit demo",
+      "Client questions are prominent in My requests",
+      "Demo does not email",
+      "Filter by request status and collapse or restore the inbox",
+      "Demo persistence after reload and between tabs in one browser",
+      "Explicit demo reset",
+      "Proactive project updates and ordinary answers in one message",
+      "Automatic scope change detection",
+      "Explicit scope acceptance, original scope and clarification",
+      "Retain matching edits on re-analysis"
+    ],
+    "steps": [
+      "On a fresh homepage choose Customer demo, Try an example, Send request, View request and Send an update. Select Try a scope change. Prefix the sample with Pickup only. and send the update. The customer should see a receipt and no developer controls.",
+      "Exit demo. Refresh the page, choose Developer demo and open the bakery request. Look for online payments, delivery tracking and a mobile app. Confirm the original text is unchanged. Filter to Replied and verify Hide requests and Show requests.",
+      "Choose Analyse request. Verify Pickup only is present and the app is absent. Edit the first requirement and save. Return to the inbox, accept changes and analyse again. Check the mobile app now appears under Deliverables and the edit survived.",
+      "Return to the inbox. Choose Review decision, then Keep original scope. Analyse again. Verify the mobile app has gone and the pickup answer is still present.",
+      "Go back to the inbox, choose Review decision, Request clarification and edit the follow-up. Choose Send question. Exit and open Customer demo. Confirm the edited question appears once. Send answers and exit.",
+      "Open Developer demo in another tab in this browser. Confirm the answer and saved decision. Exit and reset the demo. Reload and verify the developer demo starts with the blank composer."
+    ],
+    "expected": "Only accepted additions enter the brief. The answer, source, saved decision and editable follow-up stay with the correct request across tabs and refresh. No real email is sent."
+  },
+  {
+    "name": "Private developer inbox and client follow-up",
+    "viewport": "desktop",
+    "description": "Use isolated QA identities for this workflow. Use only the test mail sink and test AI service.",
+    "covers": [
+      "Customer and developer logins",
+      "sign out and anonymous denial",
+      "POST /api/desk/link",
+      "POST /api/desk/check",
+      "POST /api/desk/submit",
+      "POST /api/desk/list",
+      "POST /api/desk/open",
+      "POST /api/review",
+      "POST /api/desk/polish",
+      "POST /api/desk/message",
+      "invitation, email reply link, authorisation and isolation",
+      "inbox persistence and client answers",
+      "New request email and private developer link",
+      "in-app question notice on the confirmation screen and composer",
+      "matching client email link and reply form",
+      "Customer answer email and role-specific sign-in links",
+      "POST /api/desk/scope",
+      "Developer-only scope decisions and project updates"
+    ],
+    "steps": [
+      "Developer A signs in with Developer login, chooses Invite a client and Create request link. Copy the link.",
+      "Client B opens the link in a separate browser. Check that opening the link alone grants no inbox access. Choose Customer login, confirm the developer, type Build a bakery website with online ordering. and select Send request.",
+      "A opens the test email’s Open request link or selects the request from the inbox. Choose Analyse request, Ask client and Polish with AI. Review the message and choose Send to inbox & email.",
+      "B returns to the open confirmation screen, selects Answer questions and checks Questions for you. Open the test email’s Answer questions link as B. Both views should show the same questions once.",
+      "B answers Pickup only. and selects Send answers. Check A receives a notification in the test mail sink. A opens Read answers, confirms the correct conversation and reloads to confirm persistence.",
+      "B opens the project, chooses Send an update and submits Please add a mobile app. A opens the request, selects Accept changes, reloads and verifies that the decision is still visible and the original request text has not changed. B can read the conversation but has no decision controls.",
+      "A signs out. Unrelated test user C signs in as developer. Check that A’s request is absent. C signs out."
+    ],
+    "expected": "The request appears in A’s inbox and the test email points to it. B can answer inside My requests without using email, or follow the email link to the same thread. The reply appears for A. C cannot open that thread. No real messages are sent in this test. Only the assigned developer can accept or keep the original scope."
+  },
+  {
+    "name": "Prepare client questions and download the edited brief",
+    "viewport": "desktop",
+    "covers": [
+      "POST /api/review",
+      "message tone and selection",
+      "copy and save client message",
+      "PDF, plain text and Markdown downloads",
+      "edit title",
+      "add and undo",
+      "Pip controls",
+      "new brief reset",
+      "empty validation",
+      "Client preview matches the edited message, with no automatic send",
+      "Dataset-trained optional suggestions remain outside the confirmed scope"
+    ],
+    "description": "Check that the freelancer controls outgoing text and downloads.",
+    "steps": [
+      "On the homepage choose Developer demo, then Clinic website and Review brief. Select the title, change it to Clinic project and press Enter.",
+      "Use Add item to add a requirement named Landing page. Choose Undo and verify that the added item disappears.",
+      "Open Ask client, select Concise and all questions. Add Thanks to the end. Choose Client preview, confirm the text ends in Thanks, then choose Edit message, copy the message and select Save text. Close the dialog.",
+      "Open Export and choose Plain text. Repeat for Markdown and PDF.",
+      "Open Pip settings and select Hide Pip. Choose Done, start a New brief, confirm, and try to review a blank request.",
+      "Choose Brand identity, then Review brief. Check that color palette and typography are present and packaging is deferred. In Worth checking, add the question about sharing files. Confirm it appears under Ask client and can be edited or removed."
+    ],
+    "expected": "The client preview contains the edits when copied or downloaded. The three brief exports download with Clinic-project filenames. No message is sent. The title remains Clinic project. After resetting, Pip is hidden and an empty submission displays a validation message."
+  },
+  {
+    "name": "Keep the original message on a service failure",
+    "viewport": "mobile",
+    "description": "A failed review must leave the text editable.",
+    "covers": [
+      "POST /api/review",
+      "failure handling and input retention",
+      "Mobile example selection and clearing"
+    ],
+    "qa_faults": [
+      {
+        "method": "POST",
+        "path": "/api/review",
+        "status": 503,
+        "body_json": {
+          "error": "Temporarily unavailable"
+        }
+      }
+    ],
+    "steps": [
+      "On the homepage choose Developer demo, then Promo video, choose Clear, then enter I need a logo for my studio. and tap Review brief.",
+      "After the error appears, append By Friday. to the original message."
+    ],
+    "expected": "An error is visible after the failed review. The typed request remains and can be edited and submitted again."
+  }
+]
